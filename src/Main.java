@@ -25,7 +25,6 @@ public class Main {
         for (Kendaraan k : daftarKendaraan) {
             k.info();
             k.bergerak();
-            System.out.println("----------------------");
         }
     }
 }
